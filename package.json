@@ -1,0 +1,14 @@
+{
+  "name": "sso-system",
+  "version": "1.0.0",
+  "description": "企业级 SSO 统一登录系统 — SAML2.0 + OAuth + MFA",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
